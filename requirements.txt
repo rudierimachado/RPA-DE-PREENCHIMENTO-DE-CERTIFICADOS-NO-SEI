@@ -1,0 +1,26 @@
+# Dependências do Robô Florestal
+# Desenvolvido por RUDIERI MACHADO
+
+# Automação web
+selenium>=4.0.0
+
+# Automação de interface
+pyautogui>=0.9.54
+
+# Processamento de imagens
+opencv-python>=4.5.0
+Pillow>=8.0.0
+numpy>=1.21.0
+
+# Manipulação de dados
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# Gerenciamento de configurações
+python-dotenv>=0.19.0
+
+# Clipboard (para colagem de texto)
+pyperclip>=1.8.0
+
+# Logs e utilitários
+logging>=0.4.9.6
